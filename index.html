@@ -123,6 +123,7 @@
     :is(.page[data-page="/activities"], .home-activities-section) .activity-card{height:100%;padding-bottom:22px;border-bottom:1px solid var(--line)}
     :is(.page[data-page="/activities"], .home-activities-section) .activity-photo{display:block;position:relative;width:100%;aspect-ratio:4/3;overflow:hidden;background:var(--warm);border:1px solid var(--line)}
     :is(.page[data-page="/activities"], .home-activities-section) .activity-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+    :is(.page[data-page="/activities"], .home-activities-section) .activity-photo img.activity-photo-fill{object-fit:cover;object-position:center}
     :is(.page[data-page="/activities"], .home-activities-section) .activity-photo-zoom{position:absolute;right:10px;bottom:10px;display:grid;place-items:center;width:30px;height:30px;background:rgba(250,250,248,.94);color:var(--ink);border:1px solid var(--line);font-size:17px;line-height:1;pointer-events:none}
     :is(.page[data-page="/activities"], .home-activities-section) .activity-date{display:block;margin-top:15px;font-size:12px;letter-spacing:.06em;color:var(--muted);font-variant-numeric:tabular-nums}
     :is(.page[data-page="/activities"], .home-activities-section) .activity-title{margin-top:7px;font-size:18px;font-weight:550;letter-spacing:-.025em;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
@@ -252,7 +253,7 @@
             <ul class="activities-grid" id="home-activities-grid" role="list" tabindex="0" aria-label="최신순 연구실 활동 사진. 좌우 방향키로 이동할 수 있습니다.">
               <li><article class="activity-card" aria-labelledby="home-activity-1-title">
                 <a class="home-activity-link" href="#/activities" aria-label="2026.11 산자부 과제 워크샵 — Activities에서 보기">
-                  <span class="activity-photo"><img src="assets/activities/2026-11-project-workshop.webp" alt="산을 배경으로 야외에서 촬영한 2026년 11월 산자부 과제 워크샵 단체사진" width="2048" height="1152" loading="lazy" decoding="async"><span class="activity-photo-zoom" aria-hidden="true">→</span></span>
+                  <span class="activity-photo"><img class="activity-photo-fill" src="assets/activities/2026-11-project-workshop.webp" alt="산을 배경으로 야외에서 촬영한 2026년 11월 산자부 과제 워크샵 단체사진" width="2048" height="1152" loading="lazy" decoding="async"><span class="activity-photo-zoom" aria-hidden="true">→</span></span>
                   <time class="activity-date" datetime="2026-11">2026.11</time>
                   <h3 class="activity-title" id="home-activity-1-title">산자부 과제 워크샵</h3>
                 </a>
@@ -638,7 +639,7 @@
       <section class="page-content shell" aria-label="연구실 활동 사진">
         <ul class="activities-grid" role="list">
           <li><article class="activity-card" aria-labelledby="activity-2026-11-project-workshop-title">
-            <a class="activity-photo" href="assets/activities/2026-11-project-workshop.webp" target="_blank" rel="noopener" data-activity-photo aria-haspopup="dialog" aria-controls="activity-photo-dialog" aria-label="2026.11 산자부 과제 워크샵 사진 크게 보기"><img src="assets/activities/2026-11-project-workshop.webp" alt="산을 배경으로 야외에서 촬영한 2026년 11월 산자부 과제 워크샵 단체사진" width="2048" height="1152" loading="lazy" decoding="async"><span class="activity-photo-zoom" aria-hidden="true">↗</span></a>
+            <a class="activity-photo" href="assets/activities/2026-11-project-workshop.webp" target="_blank" rel="noopener" data-activity-photo aria-haspopup="dialog" aria-controls="activity-photo-dialog" aria-label="2026.11 산자부 과제 워크샵 사진 크게 보기"><img class="activity-photo-fill" src="assets/activities/2026-11-project-workshop.webp" alt="산을 배경으로 야외에서 촬영한 2026년 11월 산자부 과제 워크샵 단체사진" width="2048" height="1152" loading="lazy" decoding="async"><span class="activity-photo-zoom" aria-hidden="true">↗</span></a>
             <time class="activity-date" datetime="2026-11">2026.11</time>
             <h2 class="activity-title" id="activity-2026-11-project-workshop-title">산자부 과제 워크샵</h2>
           </article></li>
